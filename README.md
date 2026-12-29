@@ -1,5 +1,31 @@
 # Morning Pod - AI Podcast Generator
 
+> [!IMPORTANT]
+> **This project is deprecated (December 2026). I won't be continuing work on it.** I'm keeping the repo around as a bit of history.
+>
+> I still love the idea, and building something like this with text-to-speech could be a good project in the future. But paying for a text-to-speech model good enough to build it the way I want isn't cost-effective for me now that NotebookLM exists. As a Gemini Pro user, I can have a Gemini agent go through the articles each morning, pick the ones I'm interested in, and create a notebook for the day. Then I just kick off the audio and listen. This project doesn't serve me anymore.
+>
+> The workflow below is what I'd do instead. The original project README follows it and isn't maintained.
+
+## 💡 The idea, without building an app
+
+You can get your own personalized morning podcast with a Gemini agent and Gemini Notebook (NotebookLM):
+
+<p align="center">
+  <img src="docs/diagrams/morning-podcast-workflow.png" width="640" alt="Flowchart: newsletters go to a larger notebook of all articles and to a Gemini agent that filters them by your interests. You review the picks and tune the filters until they are right, then the picked articles go into today's notebook. Wake up, press play, and listen to the Gemini Notebook podcast.">
+</p>
+
+1. **Collect**: subscribe to the newsletters you want to follow.
+2. **Filter**: have a Gemini agent go through the articles each morning and pick the ones that match your interests.
+3. **Review and tune**: check what it picked, and adjust the filters until it reliably chooses the right articles.
+4. **Listen**: when you wake up, start the audio for the day's notebook.
+
+I also keep a larger notebook of all the articles, not just the ones picked for the day.
+
+---
+
+## 📦 Original project
+
 <!-- Status Badges -->
 
 [![Tests](https://img.shields.io/badge/tests-passing-green?style=for-the-badge&logo=checkmarx)]()
@@ -33,9 +59,10 @@ Morning Pod is an AI-powered podcast generation platform that transforms news so
 
 ## 🚀 Development Status
 
-**Current Phase**: MVP Audio Generation Pipeline  
+**Status**: Deprecated, no further development  
+**Last Phase**: MVP Audio Generation Pipeline  
 **Foundation Complete**: ✅ Web scraping system with full database persistence  
-**Next**: AI summarization and text-to-speech integration for on-demand episode generation
+**Was Planned Next**: AI summarization and text-to-speech integration for on-demand episode generation
 
 ## 🌟 Key Features
 
